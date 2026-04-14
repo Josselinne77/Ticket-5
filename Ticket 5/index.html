@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ticket 5 - Suscripción</title>
+<link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Subscription Access Control</h2>
+
+    <label>
+        <input type="checkbox" id="paid"> Usuario ha pagado
+    </label>
+
+    <select id="plan">
+        <option value="">Seleccionar plan</option>
+        <option value="basic">Basic</option>
+        <option value="premium">Premium</option>
+    </select>
+
+    <button onclick="verificarAcceso()">Ver acceso</button>
+
+    <p id="res"></p>
+</div>
+
+<script src="js/index.js"></script>
+</body>
+</html>
